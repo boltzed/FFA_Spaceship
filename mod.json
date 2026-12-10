@@ -1,0 +1,19 @@
+{
+  "repo_url": "https://github.com/boltzed/FFA_Spaceship",
+  "name": "FFA Spaceship",
+  "description": "A map set in space with 5 different colored sabers and two special abilities",
+  "mod_type": "Shared",
+  "authors": [
+    "boltzed"
+  ],
+  "dependencies": [],
+  "tags": [
+    "Map"
+  ],
+  "maps": [
+    "FFA_Spaceship"
+  ],
+  "options": {
+    "actor_mod": false
+  }
+}
